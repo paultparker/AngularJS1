@@ -1,0 +1,35 @@
+<div class="view-container">
+    <h2>{{ title }}</h2>
+
+    <div class="contact-form" ng-hide="submitted">
+        <p class="lead">We'd love to hear from you! Fill out the form below.</p>
+
+        <form name="contactForm" ng-submit="submitForm()" novalidate>
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" ng-model="contact.name" required class="form-control">
+                <span class="error" ng-show="contactForm.name.$touched && contactForm.name.$invalid">Name is required</span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" ng-model="contact.email" required class="form-control">
+                <span class="error" ng-show="contactForm.email.$touched && contactForm.email.$invalid">Valid email is required</span>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" ng-model="contact.message" rows="5" required class="form-control"></textarea>
+                <span class="error" ng-show="contactForm.message.$touched && contactForm.message.$invalid">Message is required</span>
+            </div>
+
+            <button type="submit" class="btn-primary" ng-disabled="contactForm.$invalid">Send Message</button>
+        </form>
+    </div>
+
+    <div class="success-message" ng-show="submitted">
+        <h3>Success!</h3>
+        <p>{{ responseMessage }}</p>
+        <button class="btn-primary" ng-click="submitted = false">Send Another Message</button>
+    </div>
+</div>

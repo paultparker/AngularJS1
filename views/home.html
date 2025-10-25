@@ -1,0 +1,23 @@
+<div class="view-container">
+    <h2>{{ title }}</h2>
+    <p class="lead">{{ message }}</p>
+
+    <div class="features">
+        <h3>Key Features:</h3>
+        <ul>
+            <li ng-repeat="feature in features">{{ feature }}</li>
+        </ul>
+    </div>
+
+    <div class="info-box">
+        <h3>Getting Started</h3>
+        <p>Navigate through the menu above to explore different sections of this application.</p>
+        <p>This SPA demonstrates basic AngularJS concepts including:</p>
+        <ul>
+            <li>Module definition and dependency injection</li>
+            <li>Routing with ngRoute</li>
+            <li>Controllers and scope</li>
+            <li>Data binding with ng-repeat</li>
+        </ul>
+    </div>
+</div>

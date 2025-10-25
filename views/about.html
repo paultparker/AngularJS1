@@ -1,0 +1,20 @@
+<div class="view-container">
+    <h2>{{ title }}</h2>
+    <p class="lead">{{ description }}</p>
+
+    <div class="technologies">
+        <h3>Technologies Used:</h3>
+        <div class="tech-grid">
+            <div class="tech-card" ng-repeat="tech in technologies">
+                <h4>{{ tech.name }}</h4>
+                <p><strong>Version:</strong> {{ tech.version }}</p>
+                <p>{{ tech.description }}</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="info-box">
+        <h3>Why AngularJS?</h3>
+        <p>AngularJS 1.x provides a robust framework for building dynamic web applications with features like two-way data binding, dependency injection, and a modular architecture that makes code maintainable and testable.</p>
+    </div>
+</div>
